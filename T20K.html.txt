@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+        background-color: #f5f5f5;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .container {
+        width: 100%;
+        max-width: 650px;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        margin-bottom: 20px;
+    }
+    .header {
+        background-color: #003366;
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+        border-top: 8px solid #d82028;
+    }
+    .header h1 { margin: 0; font-size: 22px; }
+    .header p { margin: 10px 0 0; font-size: 14px; opacity: 0.9; }
+
+    .content-padding { padding: 25px 20px; }
+    .section-title { display: flex; align-items: center; margin-bottom: 20px; }
+    .red-bar { width: 4px; height: 24px; background-color: #d82028; margin-right: 12px; }
+    .title-text { font-size: 18px; font-weight: bold; color: #333; }
+    .title-red { color: #d82028; }
+
+    .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 30px; }
+    .info-box { background-color: white; border: 1px solid #eee; border-radius: 10px; padding: 15px; }
+    .box-label { font-size: 12px; color: #888; margin-bottom: 8px; }
+    .box-value-big { font-size: 19px; font-weight: bold; color: #003366; }
+    .box-sub { font-size: 12px; color: #666; margin-top: 4px; }
+
+    .milestone-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    .milestone-table th { background-color: #f0f4f8; color: #003366; font-size: 12px; padding: 10px 5px; border-bottom: 1px solid #ddd; }
+    .milestone-table td { padding: 10px 5px; text-align: center; font-size: 13px; border-bottom: 1px solid #f0f0f0; }
+    .val-hkd { color: #d82028; font-weight: bold; }
+
+    .strategy-info { background-color: #f8f9fa; padding: 20px; border-radius: 10px; border-left: 5px solid #d82028; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 20px; }
+    .tab { flex: 1; padding: 10px; text-align: center; border-radius: 6px; font-size: 13px; background: #e0e0e0; color: #666; cursor: pointer; }
+    .tab.active { background: #d82028; color: white; }
+
+    .slider-box { margin: 20px 0; text-align: center; }
+    input[type=range] { width: 100%; margin: 15px 0; cursor: pointer; }
+
+    .data-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+    .legacy-box { margin-top: 20px; border: 2px solid #003366; padding: 15px; border-radius: 10px; text-align: center; }
+    .red-value-large { color: #d82028; font-size: 26px; font-weight: bold; display: block; margin: 5px 0; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>保誠信守明天多元貨幣計劃</h1>
+        <p>受保人：1 歲 (翌年歲 1) | 匯率 1:7.85 | 財富傳承分析</p>
+    </div>
+    <div class="content-padding">
+        <div class="section-title"><div class="red-bar"></div><div class="title-text">一、計劃基本資訊</div></div>
+        <div class="info-grid">
+            <div class="info-box"><div class="box-label">每年供款</div><div class="box-value-big">HKD 157,000</div><div class="box-sub">(USD 20,000)</div></div>
+            <div class="info-box"><div class="box-label">供款年期</div><div class="box-value-big">5 年</div></div>
+            <div class="info-box"><div class="box-label">總基本保費</div><div class="box-value-big">HKD 785,000</div><div class="box-sub">(USD 100,000)</div></div>
+        </div>
+        <div class="section-title"><div class="red-bar"></div><div class="title-text">二、預繳保費優惠 (3.8% 利率)</div></div>
+        <div class="info-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="info-box" style="border: 2px solid #d82028;"><div class="box-label">一筆過預繳總節省</div><div class="box-value-big" style="color:#d82028;">HKD 55,445</div><div class="box-sub">(USD 7,063)</div></div>
+            <div class="info-box"><div class="box-label">一筆過支付總額</div><div class="box-value-big">HKD 730,054</div><div class="box-sub">(USD 93,001)</div></div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="content-padding">
+        <div class="section-title"><div class="red-bar"></div><div class="title-text">三、財富增長里程碑 <span class="title-red">(不提取)</span></div></div>
+        <table class="milestone-table">
+            <thead>
+                <tr><th>保單年度</th><th>歲數</th><th>港幣總價值 (HKD)</th><th>美元總價值 (USD)</th><th>保費倍數</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>第 10 年</td><td>11 歲</td><td class="val-hkd">$1,003,536</td><td>$127,839</td><td>1.28 倍</td></tr>
+                <tr><td>第 20 年</td><td>21 歲</td><td class="val-hkd">$2,175,502</td><td>$277,134</td><td>2.77 倍</td></tr>
+                <tr><td>第 30 年</td><td>31 歲</td><td class="val-hkd">$4,594,464</td><td>$585,282</td><td>5.85 倍</td></tr>
+                <tr><td>第 40 年</td><td>41 歲</td><td class="val-hkd">$8,556,120</td><td>$1,090,000</td><td>10.9 倍</td></tr>
+                <tr><td>第 50 年</td><td>51 歲</td><td class="val-hkd">$16,066,540</td><td>$2,046,693</td><td>20.5 倍</td></tr>
+                <tr><td>第 60 年</td><td>61 歲</td><td class="val-hkd">$30,394,368</td><td>$3,871,894</td><td>38.7 倍</td></tr>
+                <tr><td>第 70 年</td><td>71 歲</td><td class="val-hkd">$57,058,094</td><td>$7,268,547</td><td>72.7 倍</td></tr>
+                <tr><td>第 80 年</td><td>81 歲</td><td class="val-hkd">$107,110,047</td><td>$13,644,592</td><td>136.5 倍</td></tr>
+                <tr><td>第 100 年</td><td>101 歲</td><td class="val-hkd">$377,433,275</td><td>$48,080,672</td><td>480.8 倍</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="container">
+    <div class="content-padding">
+        <div class="section-title"><div class="red-bar"></div><div class="title-text">四、靈活提取方案動態對比</div></div>
+        <div class="tabs">
+            <div class="tab active" onclick="switchTab(1)">方案一 (6.5%)</div>
+            <div class="tab" onclick="switchTab(2)">方案二 (7.0%)</div>
+            <div class="tab" onclick="switchTab(3)">方案三 (9.0%)</div>
+        </div>
+        <div class="strategy-info">
+            <div id="strategyText" style="color:#003366; font-weight:bold;">策略：每年提取 USD 6,500 (自第 6 年起)</div>
+            <div class="slider-box">
+                <div id="yearDisplay">保單年度：第 100 年 (受保人歲數：101 歲)</div>
+                <input type="range" id="yearSlider" min="6" max="100" value="100" oninput="updateValues(this.value)">
+            </div>
+            <div class="data-row">
+                <div class="info-box">
+                    <div class="box-label">該年提取金額</div>
+                    <div class="box-value-big" id="annualHKD">HKD 51,025</div>
+                    <div class="box-sub" id="annualUSD">(USD 6,500)</div>
+                </div>
+                <div class="info-box">
+                    <div class="box-label">累積提取總額</div>
+                    <div class="box-value-big" id="cumHKD">HKD 4,847,375</div>
+                    <div class="box-sub" id="cumUSD">(USD 617,500)</div>
+                </div>
+            </div>
+            <div class="legacy-box">
+                <div class="box-label" id="legacyLabel">提取後剩餘現金價值 (資產傳承)</div>
+                <span class="red-value-large" id="remHKD">HKD 47,249,189</span>
+                <div class="box-sub" id="remUSD">(USD 6,019,005)</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const rate = 7.85;
+    let currentOption = 1;
+
+    const optionsData = {
+        1: {
+            name: "策略：每年提取 USD 6,500 (自第 6 年起)",
+            annual: 6500,
+            startYear: 6,
+            label: "提取後剩餘現金價值 (資產傳承)",
+            values: {
+                6:68880, 7:74066, 8:85771, 9:87001, 10:90353, 11:89571, 12:92445, 13:94606, 14:96798, 15:99323, 16:99816, 17:101633, 18:104738, 19:107357, 20:112121, 21:117393, 22:119638, 23:125319, 24:129752, 25:134781, 26:139736, 27:145274, 28:150186, 29:154204, 30:158491, 31:163005, 32:167878, 33:173073, 34:178611, 35:184515, 36:190806, 37:197511, 38:204658, 39:212274, 40:220391, 41:229040, 42:238258, 43:248084, 44:258553, 45:269711, 46:281601, 47:294272, 48:307775, 49:322165, 50:337499, 51:353839, 52:371254, 53:389809, 54:409583, 55:430655, 56:453108, 57:477035, 58:502529, 59:529696, 60:558640, 61:589483, 62:622346, 63:657360, 64:694667, 65:734417, 66:776768, 67:821890, 68:869963, 69:921181, 70:975748, 71:1033882, 72:1095817, 73:1161797, 74:1232089, 75:1306971, 76:1386746, 77:1471729, 78:1562260, 79:1658699, 80:1761434, 81:1870872, 82:1987450, 83:2111634, 84:2243916, 85:2384827, 86:2534924, 87:2694807, 88:2865112, 89:3046517, 90:3239746, 91:3445567, 92:3664799, 93:3898313, 94:4147040, 95:4411969, 96:4694151, 97:4994713, 98:5314847, 99:5655825, 100:6019005
+            }
+        },
+        2: {
+            name: "策略：每年提取 USD 7,000 (自第 7 年起)",
+            annual: 7000,
+            startYear: 7,
+            label: "提取後退保價值總額 (資產傳承)",
+            values: {
+                7:80220, 8:92769, 9:94130, 10:97789, 11:96978, 12:100126, 13:102507, 14:104925, 15:107708, 16:108292, 17:110315, 18:113740, 19:116643, 20:121882, 21:127678, 22:130189, 23:136445, 24:141348, 25:146907, 26:152393, 27:158521, 28:163974, 29:168458, 30:173242, 31:178281, 32:183720, 33:189519, 34:195700, 35:202291, 36:209315, 37:216800, 38:224781, 39:233284, 40:242349, 41:252006, 42:262301, 43:273273, 44:284966, 45:297427, 46:310708, 47:324860, 48:339943, 49:356016, 50:373144, 51:391396, 52:410850, 53:431577, 54:453666, 55:477205, 56:502288, 57:529018, 58:557498, 59:587847, 60:620183, 61:654639, 62:691353, 63:730470, 64:772150, 65:816558, 66:863873, 67:914284, 68:967992, 69:1025213, 70:1086177, 71:1151127, 72:1220322, 73:1294037, 74:1372569, 75:1456231, 76:1545359, 77:1640305, 78:1741450, 79:1849196, 80:1963976, 81:2086246, 82:2216493, 83:2355237, 84:2503030, 85:2660462, 86:2828159, 87:3006789, 88:3197063, 89:3399739, 90:3615625, 91:3845580, 92:4090517, 93:4351412, 94:4629305, 95:4925298, 96:5240569, 97:5576374, 98:5934046, 99:6315007, 100:6720772
+            }
+        },
+        3: {
+            name: "策略：每年提取 USD 9,000 (自第 11 年起)",
+            annual: 9000,
+            startYear: 11,
+            label: "提取後剩餘現金價值 (資產傳承)",
+            values: {
+                11:126318, 12:130059, 13:133244, 14:136485, 15:140211, 16:141084, 17:143838, 18:148432, 19:152356, 20:159341, 21:167071, 22:170516, 23:178878, 24:185482, 25:192963, 26:200363, 27:208624, 28:216013, 29:222142, 30:228680, 31:235572, 32:243009, 33:250938, 34:259391, 35:268405, 36:278012, 37:288251, 38:299168, 39:310466, 40:321647, 41:333554, 42:346235, 43:359740, 44:374123, 45:389441, 46:405755, 47:423129, 48:441632, 49:461339, 50:482326, 51:504677, 52:528481, 53:553832, 54:580831, 55:609585, 56:640208, 57:672822, 58:707555, 59:744546, 60:783942, 61:825898, 62:870582, 63:918170, 64:968851, 65:1022826, 66:1080310, 67:1141530, 68:1206729, 69:1276167, 70:1350118, 71:1428875, 72:1512752, 73:1602081, 74:1697216, 75:1798536, 76:1906440, 77:2021359, 78:2143747, 79:2274091, 80:2412907, 81:2560746, 82:2718195, 83:2885877, 84:3064459, 85:3254649, 86:3457201, 87:3672919, 88:3902659, 89:4147332, 90:4407909, 91:4685423, 92:4980975, 93:5295739, 94:5630962, 95:5987974, 96:6368193, 97:6773125, 98:7204379, 99:7663663, 100:8152801
+            }
+        }
+    };
+
+    function formatNumber(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    }
+
+    function switchTab(opt) {
+        currentOption = opt;
+        document.querySelectorAll('.tab').forEach((t, i) => {
+            t.classList.toggle('active', i + 1 === opt);
+        });
+        const data = optionsData[opt];
+        const slider = document.getElementById('yearSlider');
+        slider.min = Math.min(...Object.keys(data.values));
+        slider.max = Math.max(...Object.keys(data.values));
+        slider.value = slider.max;
+        document.getElementById('strategyText').innerText = data.name;
+        document.getElementById('legacyLabel').innerText = data.label;
+        updateValues(slider.value);
+    }
+
+    function updateValues(year) {
+        year = parseInt(year);
+        const data = optionsData[currentOption];
+        const age = year + 1;
+        const usdVal = data.values[year];
+        const hkdVal = Math.round(usdVal * rate);
+        const currentWithdrawalUSD = (year >= data.startYear) ? data.annual : 0;
+        const currentWithdrawalHKD = Math.round(currentWithdrawalUSD * rate);
+        const count = Math.max(0, year - data.startYear + 1);
+        const cumUSD = count * data.annual;
+        const cumHKD = Math.round(cumUSD * rate);
+
+        document.getElementById('yearDisplay').innerText = `保單年度：第 ${year} 年 (受保人歲數：${age} 歲)`;
+        document.getElementById('annualHKD').innerText = `HKD ${formatNumber(currentWithdrawalHKD)}`;
+        document.getElementById('annualUSD').innerText = `(USD ${formatNumber(currentWithdrawalUSD)})`;
+        document.getElementById('cumHKD').innerText = `HKD ${formatNumber(cumHKD)}`;
+        document.getElementById('cumUSD').innerText = `(USD ${formatNumber(cumUSD)})`;
+        document.getElementById('remHKD').innerText = `HKD ${formatNumber(hkdVal)}`;
+        document.getElementById('remUSD').innerText = `(USD ${formatNumber(usdVal)})`;
+    }
+    switchTab(1);
+</script>
+</body>
+</html>
