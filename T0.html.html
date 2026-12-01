@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>保誠信守明天多元貨幣保險計劃 – 客戶簡報 (T0)</title>
+<style>
+:root{--blue:#12386F;--blue2:#2E5CA8;--blue3:#5B87C7;--blue-soft:#EDF2FA;
+  --red:#C8102E;--red2:#E4506A;--red-soft:#FBEDF0;
+  --gold:#B08B3E;--gold2:#D8BA72;--gold-soft:#FBF6EA;
+  --ink:#1F2937;--ink2:#5A6474;--ink3:#8A93A3;
+  --line:#E3E8F0;--line2:#F0F3F8;--bg:#F4F6FA;
+  --green:#0F7B5A;--green2:#1CA87D;--green-soft:#E8F7F2;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Microsoft JhengHei","PingFang HK","PingFang SC","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+.slide{min-height:100vh;background:#fff;margin:0 auto 26px;max-width:1280px;padding:46px 54px 62px;
+  position:relative;border-radius:4px;box-shadow:0 1px 3px rgba(18,56,111,.06)}
+.slide::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--blue)}
+.tag{font-size:11.5px;letter-spacing:.16em;color:var(--gold);font-weight:700;margin-bottom:12px}
+h2{font-size:27px;color:var(--blue);font-weight:800;letter-spacing:-.2px;line-height:1.25}
+h3{font-size:16px;color:var(--blue);font-weight:800;margin-bottom:2px}
+.rule{height:3px;width:58px;background:linear-gradient(90deg,var(--gold),var(--gold2));margin:14px 0 0}
+.sub{font-size:12.5px;color:var(--ink2);margin-top:9px;line-height:1.7}
+.cbrand{display:flex;align-items:center;gap:11px;margin-bottom:30px}
+.cbrand .sq{width:13px;height:13px;background:var(--red)}
+.cbrand .nm{font-size:12.5px;font-weight:800;color:var(--blue);letter-spacing:.1em}
+.cbig{font-size:46px;font-weight:800;color:var(--blue);line-height:1.12;letter-spacing:-1px}
+.cmid{font-size:19px;color:var(--red);font-weight:700;margin-top:14px}
+.cdesc{font-size:13.5px;color:var(--ink2);line-height:2;margin-top:24px;max-width:950px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:17px 18px;background:#fff}
+.kpi .k{font-size:11px;color:var(--ink3);letter-spacing:.08em;font-weight:700;margin-bottom:7px}
+.kpi .v{font-size:24px;font-weight:800;color:var(--blue);line-height:1.1}
+.kpi .v.r{color:var(--red)}.kpi .v.g{color:var(--gold)}
+.kpi .u{font-size:10.5px;color:var(--ink3);margin-top:5px}
+.plan{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.pc{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.pc .hd{padding:14px 18px;background:var(--blue);color:#fff}
+.pc .hd b{font-size:17px}.pc .hd span{font-size:11px;opacity:.9;margin-left:8px}
+.pc .bd{padding:18px}
+.pr{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line)}
+.pr:last-child{border-bottom:0}
+.pr .l{font-size:11.5px;color:var(--ink2)}.pr .r{text-align:right}
+.pr .r .h{font-size:21px;font-weight:800;color:var(--blue);line-height:1.15}
+.pr .r .h.r{color:var(--red)}.pr .r .h.g{color:var(--gold)}
+.pr .r .d{font-size:10px;color:var(--ink3);margin-top:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.tbox{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff}
+.tbox .th{padding:13px 18px;background:var(--blue-soft);border-bottom:1px solid var(--line)}
+.tbox .th .t1{font-size:14px;font-weight:800;color:var(--blue)}
+.tbox .th .t2{font-size:11px;color:var(--ink2);margin-top:3px}
+.tbox.gold .th{background:var(--gold-soft)}.tbox.gold .th .t1{color:var(--gold)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+thead th{background:var(--blue);color:#fff;font-size:11px;font-weight:700;padding:9px 10px;text-align:center;letter-spacing:.04em;line-height:1.35}
+thead th:nth-child(1){text-align:left}
+tbody td{padding:8px 10px;border-bottom:1px solid var(--line2);text-align:center;vertical-align:middle}
+tbody tr:nth-child(even){background:#FAFBFD}
+tbody tr:hover{background:var(--blue-soft)}
+tbody tr.hl{background:var(--gold-soft)}
+td.y{text-align:left;font-weight:800;color:var(--blue);font-size:13px;white-space:nowrap}
+td.y em{font-style:normal;font-size:10px;color:var(--ink3);font-weight:400;display:block;margin-top:1px}
+.hkd{font-size:15px;font-weight:800;color:var(--ink);display:block;line-height:1.2}
+.hkd.r{color:var(--red)}.hkd.b{color:var(--blue2)}.hkd.g{color:var(--gold)}
+.usd{font-size:9.5px;color:var(--ink3);display:block;margin-top:2px;font-weight:400}
+td.pm .hkd{color:var(--ink2);font-size:13.5px;font-weight:700}
+.zero{color:#C3C9D4;font-weight:700;font-size:13px}
+.pill{display:inline-block;font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:20px;background:var(--gold-soft);color:var(--gold);margin-left:6px;vertical-align:middle}
+.slabel{display:flex;align-items:baseline;gap:14px;margin-top:22px}
+.slabel .yr{font-size:34px;font-weight:800;color:var(--blue);line-height:1}
+.slabel .ag{font-size:14.5px;color:var(--gold);font-weight:700}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:6px;background:linear-gradient(90deg,var(--blue) 0%,var(--blue2) 50%,var(--gold) 100%);outline:none;margin:16px 0 5px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--gold);box-shadow:0 3px 9px rgba(0,0,0,.18);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--gold);cursor:pointer}
+.ticks{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink3);padding:0 2px}
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.cc{border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.cc .hd{padding:13px 17px;background:var(--blue);color:#fff}
+.cc .hd b{font-size:15px}.cc .hd span{font-size:10px;background:rgba(255,255,255,.2);padding:3px 8px;border-radius:20px}
+.cc .bd{padding:15px 17px}
+.kv{margin-bottom:13px}.kv:last-child{margin-bottom:0}
+.kv .k{font-size:10.5px;color:var(--ink2);letter-spacing:.05em;margin-bottom:3px}
+.kv .v{font-size:22px;font-weight:800;color:var(--blue);line-height:1.1}
+.kv .v.r{color:var(--red)}.kv .v.g{color:var(--gold)}
+.kv .u{font-size:10px;color:var(--ink3);margin-top:2px}
+.note{margin-top:22px;padding:15px 18px;background:var(--line2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;font-size:11.5px;color:var(--ink2);line-height:1.9}
+.note b{color:var(--ink)}
+.nav{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:8px}
+.nav .d{width:10px;height:10px;border-radius:50%;background:#CDD4E0;cursor:pointer;transition:.2s;border:0;padding:0}
+.nav .d.on{background:var(--red);transform:scale(1.4)}
+.footbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:11px 26px;display:flex;align-items:center;justify-content:center;gap:16px;z-index:60}
+.btn{padding:8px 20px;border:1.5px solid var(--line);border-radius:22px;background:#fff;font-size:12.5px;font-weight:700;color:var(--blue);cursor:pointer;transition:.18s;font-family:inherit}
+.btn:hover{border-color:var(--blue);background:var(--blue-soft)}
+.btn:disabled{opacity:.35;cursor:default}
+.pnum{font-size:12px;color:var(--ink3);font-weight:700;min-width:64px;text-align:center}
+/* prepay page styles */
+.prepay-hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-top:24px;align-items:stretch}
+.prepay-card{border-radius:18px;padding:28px;background:linear-gradient(135deg,var(--green) 0%,var(--green2) 100%);color:#fff;box-shadow:0 10px 28px rgba(15,123,90,.22)}
+.prepay-card .ph-label{font-size:13px;font-weight:700;letter-spacing:.12em;opacity:.9;margin-bottom:10px}
+.prepay-card .ph-save{font-size:54px;font-weight:800;line-height:1.05;margin:8px 0}
+.prepay-card .ph-sub{font-size:16px;font-weight:700;margin-top:8px}
+.prepay-card .ph-note{font-size:11.5px;opacity:.9;margin-top:14px;line-height:1.7}
+.prepay-side{display:flex;flex-direction:column;gap:14px}
+.prepay-mini{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+.prepay-mini .pm-label{font-size:11px;color:var(--ink3);font-weight:700;letter-spacing:.08em;margin-bottom:6px}
+.prepay-mini .pm-val{font-size:24px;font-weight:800;color:var(--blue);line-height:1.1}
+.prepay-mini .pm-val.r{color:var(--red)}.prepay-mini .pm-val.g{color:var(--gold)}
+.prepay-mini .pm-sub{font-size:11px;color:var(--ink2);margin-top:4px}
+.prepay-compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.prepay-col{border:1.5px solid var(--line);border-radius:14px;padding:20px;background:#fff}
+.prepay-col.active{border-color:var(--green);background:var(--green-soft)}
+.prepay-col .pc-title{font-size:13px;font-weight:800;color:var(--ink2);margin-bottom:12px}
+.prepay-col.active .pc-title{color:var(--green)}
+.prepay-col .pc-big{font-size:28px;font-weight:800;color:var(--ink);line-height:1.1}
+.prepay-col .pc-usd{font-size:11px;color:var(--ink3);margin-top:5px}
+.prepay-table{margin-top:22px}
+.prepay-table th{background:var(--green);color:#fff}
+@media (max-width:1000px){.slide{padding:34px 22px 70px}.two,.prepay-hero,.prepay-compare{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.cbig{font-size:32px}.nav{display:none}table{font-size:13px}}
+@media print{body{background:#fff}.slide{box-shadow:none;page-break-after:always;min-height:auto;margin:0;border-radius:0}.nav,.footbar{display:none}}
+
+.wd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.wd-card,.wd-control{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#f7f9fc}
+.wd-card strong{display:block;color:var(--navy,#12386f);font-size:clamp(22px,3vw,32px);margin:5px 0}
+.wd-card span,.wd-endpoints,.wd-chart small{font-size:12px;color:var(--ink2)}
+.wd-table{overflow-x:auto}
+.wd-table th,.wd-table td{padding:8px;text-align:center}
+.wd-table tbody th{color:var(--ink);background:transparent}
+.wd-control label{font-weight:700}
+.wd-control output{display:block;margin:6px 0;font-weight:800;color:#12386f}
+.wd-control input{width:100%;display:block;accent-color:#12386f;margin:10px 0}
+.wd-endpoints{display:flex;justify-content:space-between;gap:12px}
+.wd-chart>div{display:grid;grid-template-columns:74px 1fr;align-items:center;margin:7px 0;font-size:13px}
+.wd-chart>div>div{height:12px;border-radius:12px;background:#eef2f8;overflow:hidden}
+.wd-chart i{display:block;height:100%;background:#12386f;border-radius:12px}
+.wd-chart #wd-cum-bar{background:#b08b3e}
+@media(max-width:600px){.wd-grid{grid-template-columns:1fr}.wd-table th,.wd-table td{font-size:12px;padding:7px 4px}}
+</style>
+</head>
+<body>
+<div class="nav" id="nav"></div>
+
+<section class="slide">
+  <div class="cbrand"><div class="sq"></div><div class="nm">PRUDENTIAL　保誠保險有限公司</div></div>
+  <div class="tag">TRST　多元貨幣 ・ 終身人壽計劃　｜　保險計劃建議書</div>
+  <div class="cbig">保誠信守明天<br>多元貨幣保險計劃</div>
+  <div class="cmid">方案 T0　・　受保人 ANB 62 歲</div>
+  <div class="rule"></div>
+  <div class="cdesc">
+    保誠信守明天多元貨幣保險計劃是一份終身分紅人壽計劃，提供<b>保證現金價值</b>及<b>非保證紅利</b>（歸原紅利 + 終期紅利），
+    助您穩步增值財富。計劃設有<b>多元貨幣轉換</b>、<b>更換受保人</b>及<b>開枝散葉選項</b>，讓財富靈活傳承。
+    本簡報節錄建議書之「退保價值」及「身故賠償」說明摘要，美元金額按 <b>US$1 = HK$7.85</b> 折算為港元作參考。
+  </div>
+  <div class="kpis">
+    <div class="kpi"><div class="k">受保人</div><div class="v">ANB 62 歲</div><div class="u">女 ・ 非吸煙者</div></div>
+    <div class="kpi"><div class="k">保單貨幣</div><div class="v">美元 USD</div><div class="u">多元貨幣轉換選項</div></div>
+    <div class="kpi"><div class="k">保費供款年期</div><div class="v r">5 年</div><div class="u">每年 US$24,940</div></div>
+    <div class="kpi"><div class="k">保障年期</div><div class="v g">終身</div><div class="u">至 ANB 101 歲及以後</div></div>
+  </div>
+  <div class="note">
+    <b>本建議書基本資料：</b>投保時每年保費 <b>US$24,940</b>，5 年合共繳付 <b>US$124,700</b>（HK$978,895），名義金額 <b>US$124,700</b>。
+  </div>
+</section>
+
+
+
+<section class="slide">
+  <div class="tag">方案總覽　｜　建議書第 1 頁</div>
+  <h2>方案 T0　一目了然</h2>
+  <div class="rule"></div>
+  <div class="sub">下列「退保價值總額」為建議書預計數字，包含保證現金價值及非保證紅利（歸原紅利 + 終期紅利），並非保證。</div>
+  <div class="plan" id="cards"></div>
+  <div class="note">
+    <b>回本年參考：</b>第 5 年繳畢保費時，退保價值約為已繳保費的 <b>51%</b>；第 10 年約 <b>128%</b>；第 20 年約 <b>277%</b>。
+  </div>
+</section>
+
+<section class="slide">
+  <div class="tag">建議書第 2 / 8 頁 及 第 3 / 8 頁　｜　只呈現三項資料</div>
+  <h2>保單年度終結　・　繳付保費總額　・　退保價值總額</h2>
+  <div class="rule"></div>
+  <div class="two" id="two"></div>
+  <div class="note">
+    <b>港元為大字、美元為細字</b>（匯率 US$1 = HK$7.85）。
+    左表為<b>退保價值</b>（第 2/8 頁），右表為<b>身故賠償應付總額</b>（第 3/8 頁）——
+    於第 8 年及以後兩者金額相同；首 7 年因設有<b>最低身故賠償</b>（已繳基本保費之 105%），身故賠償會高於退保價值。
+  </div>
+</section>
+
+<section class="slide">
+  <div class="tag">拉杆查看不同年份　｜　方案 T0</div>
+  <h2>拖動拉杆　查看任何年度的退保價值</h2>
+  <div class="rule"></div>
+  <div class="slabel"><div class="yr" id="yrLbl">第 30 年</div><div class="ag" id="agLbl">ANB 92 歲</div></div>
+  <input type="range" id="master" min="0" max="19" step="1" value="13">
+  <div class="ticks" id="ticks"></div>
+  <div class="cmp" id="cmp"></div>
+</section>
+
+<section class="slide" style="background:linear-gradient(180deg,#fff 0%,#f8fbfa 100%)">
+  <div class="tag">建議書第 6 / 8 頁　｜　預繳保費選項</div>
+  <h2>一筆過預繳　尊享保證 3.8% 特惠利率</h2>
+  <div class="rule"></div>
+  <div class="sub">選擇於投保時以一筆過形式繳交 5 年保費及徵費，可少付保費，資金繼續以保證特惠利率滾存。</div>
+
+  <div class="prepay-hero">
+    <div class="prepay-card">
+      <div class="ph-label">預繳優惠　即時慳</div>
+      <div class="ph-save">HK$69,096<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$8,802.07</span></div>
+      <div class="ph-sub">相等於首年保費約 35%</div>
+      <div class="ph-note">
+        原本 5 年保費共 <b>HK$978,895</b>，選擇預繳只需 <b>HK$909,799</b>。<br>
+        保證特惠利率 <b>3.8%  p.a.</b>，預繳餘額於保費儲蓄戶口滾存，自動支付往後保費。
+      </div>
+    </div>
+    <div class="prepay-side">
+      <div class="prepay-mini">
+        <div class="pm-label">一筆過預繳保費</div>
+        <div class="pm-val">HK$909,799<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$115,897.93</span></div>
+        
+      </div>
+      <div class="prepay-mini">
+        <div class="pm-label">徵費（繳交保監局）</div>
+        <div class="pm-val">HK$500<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$63.75</span></div>
+        <div class="pm-sub">5 年合計</div>
+      </div>
+      <div class="prepay-mini">
+        <div class="pm-label">應付總額</div>
+        <div class="pm-val g">HK$910,299<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$115,961.68</span></div>
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="prepay-compare">
+    <div class="prepay-col">
+      <div class="pc-title">逐年繳交</div>
+      <div class="pc-big">HK$978,895<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$124,700</span></div>
+      <div class="pc-usd">每年 HK$195,779 × 5 年</div>
+    </div>
+    <div class="prepay-col active">
+      <div class="pc-title">一筆過預繳</div>
+      <div class="pc-big" style="color:var(--green)">HK$909,799<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$115,897.93</span></div>
+      <div class="pc-usd">即慳 HK$69,096</div>
+    </div>
+  </div>
+
+  <div class="prepay-table tbox">
+    <table>
+      <thead><tr><th>保單年度終結</th><th>一筆過預繳保費（不包括徵費）</th><th>投保時每年保費</th><th>預繳保費餘額</th></tr></thead>
+      <tbody>
+        <tr><td class="y">第 1 年</td><td>HK$909,799<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$115,898</span></td><td>HK$195,779<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$24,940</span></td><td><span class="hkd g">HK$714,020<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$90,958</span></span></td></tr><tr><td class="y">第 2 年</td><td>HK$0<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$0</span></td><td>HK$195,779<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$24,940</span></td><td><span class="hkd g">HK$518,241<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$66,018</span></span></td></tr><tr><td class="y">第 3 年</td><td>HK$0<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$0</span></td><td>HK$195,779<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$24,940</span></td><td><span class="hkd g">HK$322,462<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$41,078</span></span></td></tr><tr><td class="y">第 4 年</td><td>HK$0<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$0</span></td><td>HK$195,779<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$24,940</span></td><td><span class="hkd g">HK$126,683<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$16,138</span></span></td></tr><tr><td class="y">第 5 年</td><td>HK$0<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$0</span></td><td>HK$195,779<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$24,940</span></td><td><span class="hkd g">HK$0<span class="usd" style="display:block;font-size:11px;font-weight:400;line-height:1.3">US$0</span></span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note" style="border-left-color:var(--green)">
+    <b>重點：</b>預繳保費及徵費之餘額存入保費儲蓄戶口，於第 2 至第 5 年保費到期日自動用作支付保費及徵費。
+    本頁按 US$1 = HK$7.85 換算至港元整數。建議書列印時按其當時匯率列示的應付總額為 HK$909,267.13（供參考）。實際繳費金額以繳費時匯率為準。
+  </div>
+</section>
+
+
+
+<section class="slide wd-slide" id="wd-summary">
+  <div class="tag">現金提取方案　｜　港元摘要</div>
+  <h2>第 6 年起，每年提取 HK$70,650</h2>
+  <div class="rule"></div>
+  <div class="wd-grid">
+    <div class="wd-card">五年實繳總保費<strong>HK$978,895</strong></div>
+    <div class="wd-card">每年提取佔五年實繳總保費<strong>7.22%</strong></div>
+    <div class="wd-card">第 6 年提取後退保價值總額<strong>HK$667,242</strong></div>
+  </div>
+  <p>首年提取（第 6 年）為 US$9,000，提取後年末退保價值總額為 US$84,999，其中保證現金價值折合 <b>HK$395,208</b>。</p>
+  <div class="tbox wd-table"><table>
+    <thead><tr><th scope="col">保單年度終結</th><th scope="col">累積提取</th><th scope="col">累積提取佔實繳總保費</th><th scope="col">提取後退保價值總額</th></tr></thead>
+    <tbody><tr><th scope="row">第 6 年</th><td>HK$70,650</td><td>7.22%</td><td>HK$667,242</td></tr><tr><th scope="row">第 10 年</th><td>HK$353,250</td><td>36.09%</td><td>HK$838,066</td></tr><tr><th scope="row">第 15 年</th><td>HK$706,500</td><td>72.17%</td><td>HK$858,751</td></tr><tr><th scope="row">第 19 年</th><td>HK$989,100</td><td>101.04%</td><td>HK$862,244</td></tr><tr><th scope="row">第 20 年</th><td>HK$1,059,750</td><td>108.26%</td><td>HK$882,057</td></tr><tr><th scope="row">第 25 年</th><td>HK$1,413,000</td><td>144.35%</td><td>HK$943,649</td></tr><tr><th scope="row">第 30 年</th><td>HK$1,766,250</td><td>180.43%</td><td>HK$964,066</td></tr><tr><th scope="row">第 39 年</th><td>HK$2,402,100</td><td>245.39%</td><td>HK$919,714</td></tr></tbody>
+  </table></div>
+  <div class="note">提取比例以五年原實繳總保費 HK$978,895 為基準。提取額及退保價值總額均含非保證部分，實際金額可變動。現金提取會影響保單價值及身故保障。<br>資料來源：T0.pdf 實際第 17–18、21–22 頁（補充說明文件第 4–5、8–9 頁）。港元按 US$1 = HK$7.85 折算，四捨五入至整元。</div>
+</section>
+
+<section class="slide wd-slide" id="wd-interactive">
+  <div class="tag">現金提取方案　｜　互動拉桿</div>
+  <h2>累積提取與提取後退保價值</h2>
+  <div class="rule"></div>
+  <p>由第 6 年起每年提取 HK$70,650。拖動拉桿，查看各年末已提取的總額和當時的退保價值。</p>
+  <div class="wd-control">
+    <label for="wd-year">保單年度終結</label>
+    <output id="wd-year-label" for="wd-year"></output>
+    <input id="wd-year" type="range" min="5" max="39" value="6" step="1">
+    <div class="wd-endpoints"><span>第 5 年</span><span>第 39 年 · ANB 101 歲</span></div>
+  </div>
+  <div class="wd-grid" aria-live="polite">
+    <div class="wd-card">本年提取<strong id="wd-annual"></strong></div>
+    <div class="wd-card">累積提取<strong id="wd-cum"></strong><span id="wd-ratio"></span></div>
+    <div class="wd-card">提取後退保價值總額<strong id="wd-value"></strong><span id="wd-guaranteed"></span></div>
+  </div>
+  <div class="wd-chart" aria-hidden="true">
+    <div><span>累積提取</span><div><i id="wd-cum-bar"></i></div></div>
+    <div><span>退保價值</span><div><i id="wd-value-bar"></i></div></div>
+    <small>兩條長度以同一港元比例尺顯示。</small>
+  </div>
+  <div class="note">拉桿按建議書所列的固定提取方案展示各年度數字。提取額及退保價值總額均含非保證部分，實際金額可變動。<br>資料來源：T0.pdf 實際第 17–18、21–22 頁（補充說明文件第 4–5、8–9 頁）。港元按 US$1 = HK$7.85 折算，四捨五入至整元。</div>
+</section>
+
+<div class="footbar">
+  <button class="btn" id="prev">← 上一頁</button>
+  <div class="pnum" id="pnum">01 / 07</div>
+  <button class="btn" id="next">下一頁 →</button>
+</div>
+
+<script>
+const DATA = {"cv":{"Y1":{"prem":24940,"total":0},"Y2":{"prem":49880,"total":0},"Y3":{"prem":74820,"total":31035},"Y4":{"prem":99760,"total":48090},"Y5":{"prem":124700,"total":63994},"Y6":{"prem":124700,"total":93999},"Y7":{"prem":124700,"total":108764},"Y8":{"prem":124700,"total":133272},"Y9":{"prem":124700,"total":144409},"Y10":{"prem":124700,"total":159416},"Y11":{"prem":124700,"total":168743},"Y12":{"prem":124700,"total":184798},"Y13":{"prem":124700,"total":200536},"Y14":{"prem":124700,"total":217255},"Y15":{"prem":124700,"total":235602},"Y16":{"prem":124700,"total":250716},"Y17":{"prem":124700,"total":269630},"Y18":{"prem":124700,"total":292632},"Y19":{"prem":124700,"total":315692},"Y20":{"prem":124700,"total":345586},"Y21":{"prem":124700,"total":378421},"Y22":{"prem":124700,"total":404184},"Y23":{"prem":124700,"total":441582},"Y24":{"prem":124700,"total":476799},"Y25":{"prem":124700,"total":515594},"Y30":{"prem":124700,"total":729847},"ANB66":{"prem":99760,"total":48090},"ANB71":{"prem":124700,"total":144409},"ANB76":{"prem":124700,"total":217255},"ANB81":{"prem":124700,"total":315692},"ANB86":{"prem":124700,"total":476799},"ANB91":{"prem":124700,"total":685302},"ANB96":{"prem":124700,"total":938706},"ANB101":{"prem":124700,"total":1286266}},"db":{"Y1":{"prem":24940,"total":26187},"Y2":{"prem":49880,"total":52374},"Y3":{"prem":74820,"total":78561},"Y4":{"prem":99760,"total":104748},"Y5":{"prem":124700,"total":130935},"Y6":{"prem":124700,"total":130935},"Y7":{"prem":124700,"total":130935},"Y8":{"prem":124700,"total":133272},"Y9":{"prem":124700,"total":144409},"Y10":{"prem":124700,"total":159416},"Y11":{"prem":124700,"total":168743},"Y12":{"prem":124700,"total":184798},"Y13":{"prem":124700,"total":200536},"Y14":{"prem":124700,"total":217255},"Y15":{"prem":124700,"total":235602},"Y16":{"prem":124700,"total":250716},"Y17":{"prem":124700,"total":269630},"Y18":{"prem":124700,"total":292632},"Y19":{"prem":124700,"total":315692},"Y20":{"prem":124700,"total":345586},"Y21":{"prem":124700,"total":378421},"Y22":{"prem":124700,"total":404184},"Y23":{"prem":124700,"total":441582},"Y24":{"prem":124700,"total":476799},"Y25":{"prem":124700,"total":515594},"Y30":{"prem":124700,"total":729847},"ANB66":{"prem":99760,"total":104748},"ANB71":{"prem":124700,"total":144409},"ANB76":{"prem":124700,"total":217255},"ANB81":{"prem":124700,"total":315692},"ANB86":{"prem":124700,"total":476799},"ANB91":{"prem":124700,"total":685302},"ANB96":{"prem":124700,"total":938706},"ANB101":{"prem":124700,"total":1286266}}};
+const ALL = [["\u7b2c 1 \u5e74", "ANB 63 \u6b72", "Y1"], ["\u7b2c 2 \u5e74", "ANB 64 \u6b72", "Y2"], ["\u7b2c 3 \u5e74", "ANB 65 \u6b72", "Y3"], ["\u7b2c 4 \u5e74", "ANB 66 \u6b72", "Y4"], ["\u7b2c 5 \u5e74", "ANB 67 \u6b72", "Y5"], ["\u7b2c 6 \u5e74", "ANB 68 \u6b72", "Y6"], ["\u7b2c 7 \u5e74", "ANB 69 \u6b72", "Y7"], ["\u7b2c 8 \u5e74", "ANB 70 \u6b72", "Y8"], ["\u7b2c 9 \u5e74", "ANB 71 \u6b72", "Y9"], ["\u7b2c 10 \u5e74", "ANB 72 \u6b72", "Y10"], ["\u7b2c 15 \u5e74", "ANB 77 \u6b72", "Y15"], ["\u7b2c 20 \u5e74", "ANB 82 \u6b72", "Y20"], ["\u7b2c 25 \u5e74", "ANB 87 \u6b72", "Y25"], ["\u7b2c 30 \u5e74", "ANB 92 \u6b72", "Y30"], ["ANB 66 \u6b72", "\u7b2c 4 \u5e74", "ANB66"], ["ANB 71 \u6b72", "\u7b2c 9 \u5e74", "ANB71"], ["ANB 76 \u6b72", "\u7b2c 14 \u5e74", "ANB76"], ["ANB 81 \u6b72", "\u7b2c 19 \u5e74", "ANB81"], ["ANB 86 \u6b72", "\u7b2c 24 \u5e74", "ANB86"], ["ANB 101 \u6b72", "\u7b2c 39 \u5e74", "ANB101"]];
+const RATE = 7.85;
+const ANB0 = 62;
+const PLAN = {"name":"方案 T0","sub":"5 年供款","prem":24940,"total":124700,"nom":"US$124,700","file":"T0 (5年) ANB62","gender":"女","smoke":"非吸煙者"};
+const H = v => 'HK$' + Math.round(v*RATE).toLocaleString('en-US');
+const U = v => 'US$' + v.toLocaleString('en-US');
+const YEARS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30];
+const ANBS = [66, 71, 76, 81, 86, 101];
+
+// Cards
+document.getElementById('cards').innerHTML = [
+  ['投保時每年保費', PLAN.prem, 0xC8102E],
+  ['5 年繳付保費總額', PLAN.total, 0xC8102E],
+  ['第 10 年退保價值總額', DATA.cv.Y10.total, 0x2E5CA8],
+  ['第 20 年退保價值總額', DATA.cv.Y20.total, 0x2E5CA8],
+  ['第 30 年退保價值總額', DATA.cv.Y30.total, 0x12386F],
+  ['ANB 101 歲退保價值總額', DATA.cv.ANB101.total, 0xB08B3E]
+].map(([k,v,c])=>`<div class="pc"><div class="hd"><b>${k}</b></div><div class="bd" style="text-align:center">
+  <div style="font-size:28px;font-weight:800;color:#${c.toString(16).padStart(6,'0')}">${H(v)}</div>
+  <div style="font-size:11px;color:var(--ink3);margin-top:5px">${U(v)}</div>
+</div></div>`).join('');
+
+// Detail tables
+function detail(){
+  const ROWS = YEARS.map(y=>({lbl:'第 '+y+' 年', sub:'ANB '+(ANB0+y)+' 歲', key:'Y'+y, hl:(y===30)}))
+    .concat(ANBS.map(a=>({lbl:'ANB '+a+' 歲', sub:'第 '+(a-ANB0)+' 年', key:'ANB'+a, hl:(a===101)})));
+  const tbl = (title, sub, src, gold) => {
+    const rows = ROWS.map(r=>{
+      const v = src[r.key];
+      return `<tr class="${r.hl?'hl':''}"><td class="y">${r.lbl}${r.hl?'<span class="pill">重點</span>':''}<em>${r.sub}</em></td>
+        <td class="pm"><span class="hkd">${H(v.prem)}</span><span class="usd">${U(v.prem)}</span></td>
+        <td>${v.total===0?'<span class="zero">—</span>':`<span class="hkd ${gold?'g':(src===DATA.cv?'b':'r')}">${H(v.total)}</span><span class="usd">${U(v.total)}</span>`}</td></tr>`;
+    }).join('');
+    return `<div class="tbox${gold?' gold':''}"><div class="th"><div class="t1">${title}</div><div class="t2">${sub}</div></div>
+      <table><thead><tr><th>保單年度終結</th><th>繳付保費總額</th><th>${gold?'身故賠償總額':'退保價值總額'}</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  };
+  document.getElementById('two').innerHTML =
+    tbl('第 2 / 8 頁　退保價值之説明摘要', PLAN.file+'　・　保證 + 非保證　・　貨幣：美元', DATA.cv, false) +
+    tbl('第 3 / 8 頁　身故賠償之説明摘要', PLAN.file+'　・　最低身故賠償 105%　・　貨幣：美元', DATA.db, true);
+}
+detail();
+
+// Compare slider
+const master = document.getElementById('master');
+master.max = ALL.length-1;
+document.getElementById('ticks').innerHTML = ALL.map(r=>`<span>${r[0].replace('ANB ','')}</span>`).join('');
+function renderCmp(){
+  const r = ALL[+master.value];
+  document.getElementById('yrLbl').textContent = r[0];
+  document.getElementById('agLbl').textContent = r[1];
+  const v = DATA.cv[r[2]];
+  const pm = v.prem || PLAN.total;
+  const ratio = v.total>0 ? Math.round(v.total/pm*100) : 0;
+  document.getElementById('cmp').innerHTML = `
+    <div class="cc"><div class="hd"><b>繳付保費總額</b></div><div class="bd"><div class="kv"><div class="v">${H(v.prem)}</div><div class="u">${U(v.prem)}</div></div></div></div>
+    <div class="cc"><div class="hd"><b>退保價值總額</b></div><div class="bd"><div class="kv"><div class="v g">${v.total?H(v.total):'—'}</div><div class="u">${v.total?U(v.total):''}</div></div></div></div>
+    <div class="cc"><div class="hd"><b>佔已繳保費</b></div><div class="bd"><div class="kv"><div class="v r">${ratio}%</div><div class="u">退保價值 ÷ 繳付保費</div></div></div></div>`;
+}
+master.oninput = renderCmp;
+master.value = 13;
+renderCmp();
+
+const wdData = {"5":[0,0,63994,37230],"6":[9000,9000,84999,50345],"7":[9000,18000,90420,56357],"8":[9000,27000,103644,65352],"9":[9000,36000,103985,64160],"10":[9000,45000,106760,64183],"11":[9000,54000,104517,61235],"12":[9000,63000,106454,59018],"13":[9000,72000,107428,56891],"14":[9000,81000,108298,54702],"15":[9000,90000,109395,52420],"16":[9000,99000,108098,50880],"17":[9000,108000,108105,49305],"18":[9000,117000,109321,53104],"19":[9000,126000,109840,49814],"20":[9000,135000,112364,46664],"21":[9000,144000,115162,43650],"22":[9000,153000,114740,40845],"23":[9000,162000,117423,38321],"24":[9000,171000,118666,35914],"25":[9000,180000,120210,33726],"26":[9000,189000,121427,31667],"27":[9000,198000,122888,29707],"28":[9000,207000,123541,27885],"29":[9000,216000,123194,26164],"30":[9000,225000,122811,24562],"31":[9000,234000,122346,23015],"32":[9000,243000,121882,21556],"33":[9000,252000,121373,20247],"34":[9000,261000,120815,18991],"35":[9000,270000,120205,17795],"36":[9000,279000,119538,16672],"37":[9000,288000,118811,15634],"38":[9000,297000,118020,14644],"39":[9000,306000,117161,13689]};
+const wdYear = document.getElementById('wd-year');
+const wdScale = Math.max(...Object.values(wdData).map(([, cumulative, value]) => Math.max(cumulative, value)));
+function renderWithdrawal() {
+  const year = Number(wdYear.value);
+  const [annual, cumulative, value, guaranteed] = wdData[year];
+  const labels = {
+    'wd-year-label': `第 ${year} 年 · ANB ${ANB0 + year} 歲`,
+    'wd-annual': H(annual),
+    'wd-cum': H(cumulative),
+    'wd-ratio': `佔五年實繳總保費 ${(100 * cumulative / PLAN.total).toFixed(2)}%`,
+    'wd-value': H(value),
+    'wd-guaranteed': `其中保證現金價值 ${H(guaranteed)}`
+  };
+  Object.entries(labels).forEach(([id, label]) => {
+    document.getElementById(id).textContent = label;
+  });
+  document.getElementById('wd-cum-bar').style.width = `${100 * cumulative / wdScale}%`;
+  document.getElementById('wd-value-bar').style.width = `${100 * value / wdScale}%`;
+  wdYear.setAttribute('aria-valuetext', labels['wd-year-label']);
+}
+wdYear.addEventListener('input', renderWithdrawal);
+renderWithdrawal();
+
+// Nav
+const slides = [...document.querySelectorAll('.slide')];
+const nav = document.getElementById('nav');
+nav.innerHTML = slides.map((_,i)=>`<button class="d${i===0?' on':''}" data-i="${i}"></button>`).join('');
+const dots = [...nav.querySelectorAll('.d')];
+let cur = 0;
+function go(i){
+  cur = Math.max(0, Math.min(slides.length-1, i));
+  slides[cur].scrollIntoView({behavior:'smooth', block:'start'});
+  dots.forEach((d,n)=>d.classList.toggle('on', n===cur));
+  document.getElementById('pnum').textContent = String(cur+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+  document.getElementById('prev').disabled = cur===0;
+  document.getElementById('next').disabled = cur===slides.length-1;
+}
+dots.forEach(d=>d.onclick=()=>go(+d.dataset.i));
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{ if(e.target.closest('input, button, select, textarea, a, [contenteditable]')) return; if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();go(cur+1);} if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1);} });
+window.addEventListener('scroll',()=>{ const y=window.scrollY+window.innerHeight*0.35; let idx=0; slides.forEach((s,i)=>{ if(s.offsetTop<=y) idx=i; }); if(idx!==cur){ cur=idx; dots.forEach((d,n)=>d.classList.toggle('on',n===cur)); document.getElementById('pnum').textContent=String(cur+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0'); document.getElementById('prev').disabled=cur===0; document.getElementById('next').disabled=cur===slides.length-1; } },{passive:true});
+go(0);
+</script>
+</body></html>
